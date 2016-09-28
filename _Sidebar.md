@@ -1,1 +1,7 @@
+[[Login]]
 [[Main Menu]]
+[[Task List]]
+[[Calendar]]
+[[Leave]]
+[[Attendance]]
+[[Report]]
