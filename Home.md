@@ -1,5 +1,3 @@
-#Login Screen
-
->Insert Picture here
-Type in your User ID and password on the login screen. If this is your first time logging in, please check with your administrator for the password.
+#BIPO Platform
+BIPO Platform is an office automation and employee life-cycle management system. The aim of BIPO is to increase the productivity and employee engagement level of organizations.
 
