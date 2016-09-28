@@ -2,7 +2,7 @@ Calendar provide a means of viewing your roster, public holidays and leave recor
 ![Calendar](http://i66.tinypic.com/2lsk7dz.jpg)
 
 ##Role
-Role affects the level of viewing access you have for the _Calendar_ screen. For example:  
+Role affects the level of access you have for the _Calendar_ screen. For example:  
 
 ####Manager
 Managers are able to view the calendar records of their subordinates.
