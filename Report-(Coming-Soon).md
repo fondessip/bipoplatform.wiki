@@ -12,7 +12,7 @@ Allows for the generation of your subordinates data.
 ![ReportManager](http://i63.tinypic.com/16iz3ms.jpg)  
 
 ###Subordinate Level
-Blah Blah Blah
+Depending on your role in the organization and the organization tree structure, you may be able to view multiple levels beyond your immediate subordinates(e.g. CEO may be able to view HOD and HOD's subordinates).
 
 ###Print For
 Blah Blah Blah
