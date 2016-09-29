@@ -1,8 +1,11 @@
-The _Task List_ contain items requiring your action.
+The _Task List_ contain items that you can take action on.
 ![Task List](http://i67.tinypic.com/28mo8yg.jpg)
 
-##Workflow Type  
-![Workflow Type](http://i65.tinypic.com/nbs0g4.jpg)  
+#Pending Approval  
+![Workflow Type](http://i65.tinypic.com/nbs0g4.jpg) 
+Workflows that are submitted and routed to you for further action will be listed here
+
+###Workflow Type  
 The drop-down list classifies the type of workflows requiring your attention. For example:
 
 ####Leave Apply/Cancel
