@@ -6,4 +6,8 @@ The _Welcome_ screen contains information of important system events requiring y
 
 ##Company Notice
 ![Company Notice](http://i65.tinypic.com/2dkyhdy.jpg)  
-The _Company Notice_ screen contains broadcast information that your system administrator(s) has setup for your attention.   
+The _Company Notice_ screen contains broadcast information that your system administrator(s) has setup for your attention.
+
+##Task List
+![Task List](http://i65.tinypic.com/nc1els.jpg)
+The _Task List_ contains a collection of workflow related functions.
