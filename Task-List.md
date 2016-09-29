@@ -8,14 +8,17 @@ Workflows that are submitted and routed to you for further action will be listed
 ###Workflow Type  
 The drop-down list classifies the type of workflows requiring your attention. For example:
 
-####Leave Apply/Cancel
+#####Leave Apply/Cancel
 Leave submission and cancellation requests are shown here if it is pending your approval.
 
-####OT Apply/Cancel
+#####OT Apply/Cancel
 Overtime application and cancellation requests are shown here if it is pending your approval.
 
-####Daily Attendance
+#####Daily Attendance
 Clock In/Out amendments requests are shown here if it is pending your approval. 
 
-##Batch Approval
-Clicking on multiple checkboxes allow you to approve multiple records at once. Rejection has to be done on a per record basis as reason for rejection is mandatory.
+###Batch Approval
+Clicking on multiple checkboxes allow you to approve multiple records at once.
+
+###Batch Rejection
+Rejection has to be done on a per record basis as reason for each rejection is mandatory.
