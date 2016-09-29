@@ -1,7 +1,7 @@
-The _Task List_ contain items that you can take action on.
+The _Task List_ contains items that you can take action on.
 ![Task List](http://i67.tinypic.com/28mo8yg.jpg)
 
-#Pending Approval  
+##Pending Approval  
 ![Workflow Type](http://i65.tinypic.com/nbs0g4.jpg) 
 Workflows that are submitted and routed to you for further action will be listed here
 
