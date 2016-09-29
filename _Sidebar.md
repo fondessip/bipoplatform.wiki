@@ -1,4 +1,5 @@
->[[Login]]  
+>[[Home]]
+[[Login]]  
 [[Main Menu]]  
 [[Pending Approval]]
 [[Delegation]]  
