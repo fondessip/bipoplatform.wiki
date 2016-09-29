@@ -1,6 +1,5 @@
-![Pending Approval](http://i68.tinypic.com/fk438h.jpg)
-
-##Pending Approval  
+The menu contains a listing of workflows pending your action.  
+![Pending Approval](http://i68.tinypic.com/fk438h.jpg)  
 Workflows that are submitted and routed to you for further action will be listed here
 ![Workflow Type](http://i65.tinypic.com/nbs0g4.jpg)
 
