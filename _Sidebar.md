@@ -1,7 +1,7 @@
 >[[Home]]  
 [[Login]]  
 [[Main Menu]]  
-[[Pending Approval]]
+[[Pending Approval]]  
 [[Delegation]]  
 [[Calendar]]  
 [[Leave (Coming Soon)]]  
