@@ -2,7 +2,7 @@ The _Attendance_ module is accessible from the main menu.
 ![Attendance Module](http://i66.tinypic.com/oj4ewn.jpg)  
 
 ##Apply OT  
-![Apply OT](http://inserthere)  
+![Apply OT](http://i63.tinypic.com/eqdzqq.jpg)  
 You may submit your overtime application for approval here. 
 
 ##OT Application
