@@ -8,7 +8,7 @@ The various functions and its uses are listed below:
 ![Leave Apply](http://i65.tinypic.com/54sisk.png)
 
 ##Leave Record
-![Leave Record](http://i65.tinypic.com/71ln3q.png)
+![Leave Record](http://i63.tinypic.com/30m4q2s.png)
 
 ##Leave Status  
 ![Leave Status](http://i66.tinypic.com/20741aa.png)
