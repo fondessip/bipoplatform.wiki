@@ -3,6 +3,6 @@
 [[Pending Approval]]  
 [[Delegation]]  
 [[Calendar]]  
-[[Leave (Coming Soon)]]  
+[[Leave]]  
 [[Attendance]]  
 [[Report]]  
