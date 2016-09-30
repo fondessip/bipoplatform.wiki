@@ -9,3 +9,6 @@ The various functions and its uses are listed below:
 
 ##Leave Record
 ![Leave Record](http://i65.tinypic.com/71ln3q.png)
+
+##Leave Status  
+![Leave Status](http://i66.tinypic.com/20741aa.png)
