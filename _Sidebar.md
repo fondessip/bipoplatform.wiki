@@ -4,5 +4,5 @@
 [[Delegation]]  
 [[Calendar]]  
 [[Leave (Coming Soon)]]  
-[[Attendance (Coming Soon)]]  
+[[Attendance]]  
 [[Report]]  
