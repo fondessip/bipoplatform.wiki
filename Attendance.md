@@ -1,5 +1,7 @@
 The _Attendance_ module is accessible from the main menu.  
 ![Attendance Module](http://i66.tinypic.com/oj4ewn.jpg)  
+The various functions and its uses are listed below:
+![Attendance Menu](http://i64.tinypic.com/2ynrkte.jpg)  
 
 ##Apply OT  
 ![Apply OT](http://i63.tinypic.com/eqdzqq.jpg)  
