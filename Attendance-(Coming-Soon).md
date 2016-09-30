@@ -6,11 +6,11 @@ The _Attendance_ module is accessible from the main menu.
 You may submit your overtime application for approval here. 
 
 ##OT Application
-![OT Application](http://inserthere)  
+![OT Application](http://insertpicture)  
 The menu provides a historical view of the overtime application records. 
 
 ##Daily Attendance
-![Daily Attendance](http://inserthere)  
+![Daily Attendance](http://i67.tinypic.com/9gzu53.jpg)  
 You will be able to view your attendance details, and depending on your organizational setup, information like your clock in records, overtime, lateness, undertime and leave records may be visible.
 
 ##Roster
