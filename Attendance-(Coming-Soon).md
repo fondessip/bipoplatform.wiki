@@ -3,7 +3,7 @@ The _Attendance_ module is accessible from the main menu.
 
 ##Apply OT  
 ![Apply OT](http://i63.tinypic.com/eqdzqq.jpg)  
-You may submit your overtime application for approval here. 
+You may submit your overtime application for approval here. As a manager, you will also be able to submit an application on behalf of your subordinates.
 
 ##OT Application
 ![OT Application](http://insertpicture)  
@@ -15,6 +15,6 @@ You will be able to view your attendance details, and depending on your organiza
 
 ##Roster
 ![Roster](http://i66.tinypic.com/2hn12xw.jpg)  
-You will be able to view your roster records here. As a manager you will also be able to alter the roster of your subordinates. When you are satisfied with the changes, click on _Save_.
+You will be able to view your roster records here. As a manager, you will also be able to alter the roster of your subordinates. When you are satisfied with the changes, click on _Save_.
 
 
