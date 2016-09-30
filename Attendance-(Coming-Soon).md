@@ -3,18 +3,18 @@ The _Attendance_ module is accessible from the main menu.
 
 ##Apply OT  
 ![Apply OT](http://inserthere)  
-Blah Blah Blah Blah
+You may submit your overtime application for approval here. 
 
 ##OT Application
 ![OT Application](http://inserthere)  
-Blah Blah Blah Blah Blah
+The menu provides a historical view of the overtime application records. 
 
 ##Daily Attendance
 ![Daily Attendance](http://inserthere)  
-Blah Blah Blah Blah Blah
+You will be able to view your attendance details, and depending on your organizational setup, information like your clock in records, overtime, lateness, undertime and leave records may be visible.
 
 ##Roster
-![Roster](http://inserthere)  
-Blah Blah Blah Blah Blah
+![Roster](http://i66.tinypic.com/2hn12xw.jpg)  
+You will be able to view your roster records here. As a manager you will also be able to alter the roster of your subordinates. When you are satisfied with the changes, click on _Save_.
 
 
