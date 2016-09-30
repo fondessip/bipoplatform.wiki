@@ -8,7 +8,7 @@ The various functions and its uses are listed below:
 You may submit your overtime application for approval here. As a manager, you will also be able to submit an application on behalf of your subordinates.
 
 ##OT Application
-![OT Application](http://insertpicture)  
+![OT Application](http://i65.tinypic.com/2rz7x3t.jpg)  
 The menu provides a historical view of the overtime application records. 
 
 ##Daily Attendance
