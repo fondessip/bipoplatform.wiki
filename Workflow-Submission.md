@@ -16,4 +16,3 @@ Workflow has been cancelled _after_ it has been approved previously.
 
 ####Withdrawn
 Workflow has been withdrawn _before_ it has been approved previously.
-[[Workflow Submission|Approved]]
