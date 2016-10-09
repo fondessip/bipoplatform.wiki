@@ -1,4 +1,3 @@
-##Submission Status  
 When you submit a workflow, it may go through a series of stages below:  
 **![WorkFlow Status](http://i63.tinypic.com/1pyws3.jpg)**
 
