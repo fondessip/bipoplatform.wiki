@@ -8,10 +8,10 @@ Workflow has completed all necessary approvals and is deemed as complete. All le
 Workflow has yet to complete all necessary approvals. One or more levels have yet to be approved.
 
 ####Rejected  
-Workflow has been rejected. One level has rejected.
+Workflow that has been rejected. One level has rejected.
 
 ####Cancelled  
-Workflow has been cancelled _after_ it has been approved previously.
+Workflow that has been cancelled _after_ it has been approved previously.
 
 ####Withdrawn
-Workflow has been withdrawn _before_ it has been approved previously.
+Workflow that has been withdrawn _before_ it has been approved previously.
