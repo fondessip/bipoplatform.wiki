@@ -1,5 +1,6 @@
 >[[Login]]  
-[[Main Menu]]  
+[[Main Menu]] 
+[[Workflow Submission]] 
 [[Pending Approval]]  
 [[Delegation]]  
 [[Calendar]]  
