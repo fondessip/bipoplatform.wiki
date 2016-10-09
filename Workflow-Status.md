@@ -1,4 +1,4 @@
-When you submit a workflow, it may go through a series of stages below:  
+When you submit a workflow, it may go through a series of status below:  
 **![WorkFlow Status](http://i63.tinypic.com/1pyws3.jpg)**
 
 ####Approved  
