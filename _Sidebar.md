@@ -7,6 +7,4 @@
 [[Leave]]  
 [[Attendance]]  
 [[Payroll]]  
-[[Lilian Test]]  
-[[Procurement (Coming Soon)]]  
 [[Report]]  
