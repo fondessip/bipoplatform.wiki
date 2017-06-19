@@ -5,6 +5,6 @@
 [[Delegation]]  
 [[Calendar]]  
 [[Leave]]  
-[[Attendance]]
-[[Payroll]] 
+[[Attendance]]  
+[[Payroll]]  
 [[Report]]  
