@@ -1,6 +1,8 @@
-### Sample Photo 1
+# Payroll
 
-![Main Menu](http://i63.tinypic.com/sd3476.jpg)
+* 1 Payrun Creation
+
+![Payrun](http://i67.tinypic.com/313i3ix.jpg)
 
 ### Sample Photo 2
 
