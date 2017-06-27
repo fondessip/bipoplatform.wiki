@@ -17,4 +17,12 @@
 2) Include the bank value date.
 3) Click on 'Update' button to save the record.
 
+## Payroll Processing
+
+![Payroll Processing 1] (http://i63.tinypic.com/k00ea0.jpg)
+
+1) Select the Pay Group
+2) Select the Pay Run
+3) Click on 'Process' button
+
 
