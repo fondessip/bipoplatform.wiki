@@ -34,6 +34,7 @@ To preview Payroll Summary Report, select the Report Type 'Detailed', Display Op
 ![Payroll Summary Report](http://i63.tinypic.com/2iik8q0.jpg)
 
 ## Generate Bank File
+
 ![Bank File](http://i65.tinypic.com/2m2fity.jpg)
 
 1) Select from the drop down list for the bank file for bank submission.
@@ -44,5 +45,21 @@ To preview Payroll Summary Report, select the Report Type 'Detailed', Display Op
 6) Click the Spreadsheet button to export the report into spreadsheet format for viewing.
 7) Click the Preview button to generate the bank diskette file and view the bank reports on screen.
 8) Click the Print button to generate the bank file and print bank reports immediately.
+
+### Sample of Bank Generated Reports
+
+1) Bank submission file
+
+![Bank txt file](http://i63.tinypic.com/2ivb5f5.jpg)
+
+2) Bank Detail Report
+
+![Bank Detail Report](http://i67.tinypic.com/15duidl.jpg)
+
+3) Bank Dump Copy
+
+![Bank Dump Copy](http://i66.tinypic.com/2j17uxd.jpg)
+
+
 
 
