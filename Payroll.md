@@ -4,7 +4,7 @@
 
 ![Payrun1](http://i66.tinypic.com/2ex7jap.jpg)
 
-* Click the add button to add new pay run code. Refer to the screenshot above.
+* 1. Click the add button to add new pay run code. Refer to the screenshot above.
 * Choose from the drop down list for the 'Year' and 'Pay Group'.
 * Add Pay Run window will pop-up .
 * To delete the record, select from the list.  Next, click the delete button to remove the record.
