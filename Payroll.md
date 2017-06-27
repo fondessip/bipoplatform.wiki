@@ -48,15 +48,15 @@ To preview Payroll Summary Report, select the Report Type 'Detailed', Display Op
 
 ### Sample of Bank Generated Reports
 
-a) Bank submission file
+Sample 1: Bank submission file
 
 ![Bank txt file](http://i63.tinypic.com/2ivb5f5.jpg)
 
-b) Bank Detail Report
+Sample 2: Bank Detail Report
 
 ![Bank Detail Report](http://i67.tinypic.com/15duidl.jpg)
 
-c) Bank Dump Copy
+Sample 3: Bank Dump Copy
 
 ![Bank Dump Copy](http://i66.tinypic.com/2j17uxd.jpg)
 
@@ -76,15 +76,15 @@ NOTE: Choose the correct CPF format: CPF (PatLine) or CPF PAL.
 5. Click the Preview button to generate the CPF file and view the CPF reports on screen.
 6. Click the Print button to print the CPF reports immediately.
 
-Eg. CPF PAL text file (in notepad view)
+Sample 1. CPF PAL text file (in notepad view)
 
 ![CPF PAL txt file](http://i65.tinypic.com/2wdyk36.jpg)
 
-Eg. CPF PAL Detail Report
+Sample 2. CPF PAL Detail Report
 
 ![CPF PAL Detail Report](http://i65.tinypic.com/2j4w00z.jpg)
 
-Eg. CPF PAL Summary Report
+Sample 3. CPF PAL Summary Report
 
 ![CPF PAL Summary Report](http://i63.tinypic.com/302sax4.jpg)
 
