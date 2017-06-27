@@ -1,8 +1,16 @@
 # Payroll
 
-## Payrun Creation
+## Pay Run
 
-![Payrun](http://i67.tinypic.com/313i3ix.jpg)
+![Payrun1](http://i66.tinypic.com/2ex7jap.jpg)
+
+* 1. Click the add button to add new pay run code. Refer to the screenshot above.
+* 2. Choose from the drop down list for the 'Year' and 'Pay Group'.
+* 3. Add Pay Run window will pop-up .
+* 4. To delete the record, select from the list.  Next, click the delete button to remove the record.
+* 5. Click the undo button to clear the unsaved informed.
+* 6. Click the refresh button to update the information.
+
 
 ### Sample Photo 2
 
