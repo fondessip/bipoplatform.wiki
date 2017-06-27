@@ -25,4 +25,7 @@
 2) Select the Pay Run
 3) Click on 'Process' button
 
+## Preview Payroll Summary Report
+
+![Preview Payroll Summary Report 1](http://i67.tinypic.com/21l52rk.jpg)
 
