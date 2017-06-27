@@ -1,5 +1,3 @@
-# Payroll
-
 ## Pay Run
 
 ![Payrun1](http://i66.tinypic.com/2ex7jap.jpg)
