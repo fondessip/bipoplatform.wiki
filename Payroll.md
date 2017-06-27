@@ -4,21 +4,17 @@
 
 ![Payrun1](http://i66.tinypic.com/2ex7jap.jpg)
 
-* 1) Click the add button to add new pay run code. Refer to the screenshot above.
-* 2) Select from the drop down list for the 'Year' and 'Pay Group'.
-* 3) Click on the '+' button to add Pay Run. The details will appear in the form and table once the pay run is successfully added.
-* 4) To delete the record, select from the list.  Next, click the delete button to remove the record.
+1) Click the add button to add new pay run code. Refer to the screenshot above.
+2) Select from the drop down list for the 'Year' and 'Pay Group'.
+3) Click on the '+' button to add Pay Run. The details will appear in the form and table once the pay run is successfully added.
+4) To delete the record, select from the list.  Next, click the delete button to remove the record.
 
 ## Add Pay Run Details
 
 ![Payrun 2](http://i68.tinypic.com/21jpp55.jpg)
 
-+ List 1
-+ List 2
-+ List 3
-
-1) Test 1
-2) Test 2
-3) Test 3
+1) Ensure the 'Date Start' and 'Date End' is in full month cycle.
+2) Include the bank value date.
+3) Click on 'Update' button to save the record.
 
 
