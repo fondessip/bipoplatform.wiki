@@ -17,7 +17,7 @@
 2) Include the bank value date.
 3) Click on 'Update' button to save the record.
 
-## Payroll Processing
+## Payroll Processing  
 
 ![Payroll Processing 1] (http://i63.tinypic.com/k00ea0.jpg)
 
