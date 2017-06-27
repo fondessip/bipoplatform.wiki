@@ -1,6 +1,6 @@
 # Payroll
 
-* 1 Payrun Creation
+## Payrun Creation
 
 ![Payrun](http://i67.tinypic.com/313i3ix.jpg)
 
