@@ -28,3 +28,6 @@
 ![Preview Payroll Summary Report 1](http://i67.tinypic.com/21l52rk.jpg)
 
 To preview Payroll Summary Report, select the Report Type 'Detailed', Display Option 'Payment', Pay Runs then click on 'Preview' button to view in PDF format. Click on 'Spreadsheet' to download in Spreadsheet format.
+
+### Sample of Payroll Summary Report
+![Payroll Summary Report](http://i63.tinypic.com/2iik8q0.jpg)
