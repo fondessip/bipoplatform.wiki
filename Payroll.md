@@ -34,15 +34,15 @@ To preview Payroll Summary Report, select the Report Type 'Detailed', Display Op
 ![Payroll Summary Report](http://i63.tinypic.com/2iik8q0.jpg)
 
 ## Generate Bank File
-![Bank File](http://i68.tinypic.com/r1ac87.jpg)
+![Bank File](http://i65.tinypic.com/2m2fity.jpg)
 
-1) Select from the drop down list, the bank file for the bank submission.
+1) Select from the drop down list for the bank file for bank submission.
 2) Input the value date
-3) 
+3) Select the correct Pay Runs
 4) Input all the required bank submission details, like Account No, Account Name, Company ID, Value Date, etc.  [Note] : Difference banks will request different bank submission details.
 5) Click the detail button to open the query selection form to define the sort method and range, as required.
 6) Click the Spreadsheet button to export the report into spreadsheet format for viewing.
 7) Click the Preview button to generate the bank diskette file and view the bank reports on screen.
-8) Click the Print button to generate the bank diskette file and print bank reports immediately.
+8) Click the Print button to generate the bank file and print bank reports immediately.
 
 
