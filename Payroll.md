@@ -19,7 +19,7 @@
 
 ## Payroll Processing  
 
-![Payroll Processing 1] (http://i63.tinypic.com/k00ea0.jpg)
+![Payroll Processing 1](http://i63.tinypic.com/k00ea0.jpg)
 
 1) Select the Pay Group
 2) Select the Pay Run
