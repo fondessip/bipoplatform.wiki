@@ -15,7 +15,7 @@ Allows for the generation of your subordinates data.
 Depending on your role in the organization and the organization tree structure, you may be able to view multiple levels beyond your immediate subordinates(e.g. CEO may be able to view HOD and HOD's subordinates).
 
 ### Print For
-####All 
+#### All 
 Employees including the multiple levels beyond your immediate subordinates.
 
 #### Existing
